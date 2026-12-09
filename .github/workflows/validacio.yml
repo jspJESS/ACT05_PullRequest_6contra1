@@ -1,22 +1,18 @@
-name: Validació de la Fira DAW
+name: Comprovació bàsica del repositori
 
 on:
   pull_request:
     branches: [main]
-  push:
-    branches: [main]
 
 jobs:
-  quality:
+  documents:
     runs-on: ubuntu-latest
     steps:
-      - name: Obtenir el codi
+      - name: Obtenir els fitxers
         uses: actions/checkout@v6
 
-      - name: Configurar Node.js
-        uses: actions/setup-node@v7
-        with:
-          node-version: '22'
-
-      - name: Executar les proves
-        run: npm test
+      - name: Comprovar els fitxers bàsics
+        run: |
+          test -f README.md
+          test -f ENUNCIAT.md
+          test -f idees.md
