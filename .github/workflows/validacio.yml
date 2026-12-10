@@ -13,6 +13,6 @@ jobs:
 
       - name: Comprovar els fitxers bàsics
         run: |
-          test -f README.md
+          test -f READMttrtE.md
           test -f ENUNCIAT.md
           test -f idees.md
