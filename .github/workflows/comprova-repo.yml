@@ -13,6 +13,6 @@ jobs:
 
       - name: Comprobar los archivos básicos
         run: |
-          test -f READMEeee.md
+          test -f README.md
           test -f ENUNCIAT.md
           test -f idees.md
