@@ -1,0 +1,25 @@
+name: Comprobación del repositorio
+
+on:
+  push:
+    paths:
+      - "**.md"
+      - ".github/workflows/**"
+  pull_request:
+    branches: [main]
+    paths:
+      - "**.md"
+      - ".github/workflows/**"
+
+jobs:
+  documents:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obtener los archivos
+        uses: actions/checkout@v6
+
+      - name: Comprobar que existen
+        run: |
+          test -f README.md
+          test -f ENUNCIAT.md
+          test -f idees.md
