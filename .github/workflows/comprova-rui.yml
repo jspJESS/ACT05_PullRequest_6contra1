@@ -16,3 +16,5 @@ jobs:
           test -f README.md
           test -f ENUNCIAT.md
           test -f idees.md
+      - name: Comprobar que README no está vacío
+        run: test -s README.md
